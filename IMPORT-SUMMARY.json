@@ -1,0 +1,53 @@
+{
+  "project": "TV SOURCE – IMPORT ALL REVIEW",
+  "repository_target": "cuongtran4387nd-alt/TV",
+  "mode": "review_only_no_github_write",
+  "main_playlists": {
+    "sports": 13,
+    "tv": 331,
+    "movies": 30,
+    "unclassified_no_direct_url": 4
+  },
+  "source_entries_read": 378,
+  "source_files_used": [
+    "tivi.m3u8",
+    "tvip.m3u"
+  ],
+  "duplicates_removed": 0,
+  "entries_removed_from_source_playlists": 0,
+  "original_files_preserved": [
+    "README.md",
+    "demo_plugin.json",
+    "pl_film.json",
+    "tivi.m3u8",
+    "tvip.m3u",
+    "tx.m3u8",
+    "tz.m3u8"
+  ],
+  "adult_or_special_playlists_preserved_as_originals": [
+    "tx.m3u8",
+    "tz.m3u8"
+  ],
+  "external_sources_catalogued": 16,
+  "important": "The main three playlists are categorized copies of entries from tivi.m3u8 and tvip.m3u. Duplicate entries and alternate URLs are intentionally retained. The original four M3U files and all JSON/JS/plugin files remain untouched under originals/TV-main. tx/tz are preserved as originals and not merged into the three general TV categories.",
+  "new_external_references_added": [
+    "THTT Pages M3U endpoint",
+    "thcoban IPTV Auto Update repository",
+    "thcoban IPTV Auto Update vn.m3u",
+    "Football M3U Source Manager code reference",
+    "Xôi Lạc Z API source code reference"
+  ],
+  "user_confirmed_active_source": {
+    "name": "ttthethao6",
+    "url": "http://tinyurl.com/ttthethao6",
+    "confirmation_date": "2026-12-25",
+    "confirmation": "User reports personally tested and working."
+  },
+  "thcoban_repository_review": {
+    "repository": "https://github.com/thcoban/IPTV_Auto_Update",
+    "playlist": "https://raw.githubusercontent.com/thcoban/IPTV_Auto_Update/main/vn.m3u",
+    "entries": 151,
+    "latest_commit_observed": "2026-10-10T19:29:36Z",
+    "warning": "Some TV360 JWT tokens in the fetched snapshot expire 2026-10-11; do not classify that snapshot as currently active."
+  }
+}

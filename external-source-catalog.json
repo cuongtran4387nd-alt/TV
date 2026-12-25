@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "project": "TV SOURCE",
+  "repository_target": "cuongtran4387nd-alt/TV",
+  "mode": "review_only",
+  "preserve_all_sources": true,
+  "sources": [
+    {
+      "name": "hieu-TQS profile",
+      "url": "https://github.com/hieu-TQS",
+      "kind": "github_profile",
+      "category": "reference",
+      "status": "source_reference_only",
+      "note": "User requested preservation; repository links are referenced, not mirrored wholesale."
+    },
+    {
+      "name": "hieu-TQS TV playlist",
+      "url": "https://raw.githubusercontent.com/hieu-TQS/TV/main/TV.m3u",
+      "kind": "m3u",
+      "category": "movies_and_mixed",
+      "status": "source_reference_only",
+      "observed_entries": 181,
+      "note": "Playlist observed to contain VOD/series and VTVcab entries. Keep as external source; no filtering."
+    },
+    {
+      "name": "hieu-TQS TV-DRM",
+      "url": "https://github.com/hieu-TQS/TV-DRM",
+      "kind": "github_repo",
+      "category": "reference",
+      "status": "source_reference_only",
+      "note": "Repository retained as a reference link; no DRM keys extracted."
+    },
+    {
+      "name": "thcoban repositories",
+      "url": "https://github.com/thcoban?tab=repositories",
+      "kind": "github_profile",
+      "category": "reference",
+      "status": "unresolved",
+      "note": "Profile link retained exactly; repository contents not mirrored."
+    },
+    {
+      "name": "ttthethao6",
+      "url": "http://tinyurl.com/ttthethao6",
+      "kind": "short_url",
+      "category": "sports",
+      "status": "user_verified_active_2026-12-25",
+      "note": "Người dùng vừa tự kiểm tra và xác nhận nguồn vẫn phát tốt ngày 2026-12-25. Giữ nguyên URL TinyURL ban đầu; không tự thay URL này bằng mirror khác."
+    },
+    {
+      "name": "vmt47",
+      "url": "http://tinyurl.com/vmt47",
+      "resolved_url": "https://raw.githubusercontent.com/vuminhthanh12/vuminhthanh12/refs/heads/main/vmttv",
+      "kind": "m3u",
+      "category": "mixed_tv_sports_movies",
+      "status": "source_reference_only",
+      "observed_entries": 526,
+      "note": "Full original source link retained; no categories or entries removed from this reference."
+    },
+    {
+      "name": "IPTV-ORG Vietnam playlist",
+      "url": "https://iptv-org.github.io/iptv/countries/vn.m3u",
+      "kind": "m3u",
+      "category": "mixed_tv",
+      "status": "reference_only"
+    },
+    {
+      "name": "IPTV-ORG sports playlist",
+      "url": "https://iptv-org.github.io/iptv/categories/sports.m3u",
+      "kind": "m3u",
+      "category": "sports",
+      "status": "reference_only"
+    },
+    {
+      "name": "IPTV-ORG movies playlist",
+      "url": "https://iptv-org.github.io/iptv/categories/movies.m3u",
+      "kind": "m3u",
+      "category": "movies",
+      "status": "reference_only"
+    },
+    {
+      "name": "Free-TV IPTV",
+      "url": "https://github.com/Free-TV/IPTV",
+      "kind": "github_repo",
+      "category": "reference",
+      "status": "reference_only"
+    },
+    {
+      "name": "HaNoiIPTV",
+      "url": "https://github.com/HaNoiIPTV/HaNoiIPTV.m3u",
+      "kind": "github_repo",
+      "category": "mixed_tv",
+      "status": "source_reference_only",
+      "observed_entries": 274,
+      "note": "Original repository link retained; playlist contains multiple alternatives and short links."
+    },
+    {
+      "name": "THTT Pages M3U endpoint",
+      "url": "https://thtt.pages.dev/tttt.m3u",
+      "kind": "m3u",
+      "category": "sports",
+      "status": "code_reference_not_independently_playback_tested",
+      "note": "URL được khai báo là nguồn ưu tiên trong m3uSourceManager.ts, với nhãn THTT Live Sports (ttthethao6). Người dùng xác nhận TinyURL gốc đang hoạt động; trạng thái phát độc lập của URL Pages này chưa được kiểm thử riêng."
+    },
+    {
+      "name": "thcoban IPTV Auto Update repository",
+      "url": "https://github.com/thcoban/IPTV_Auto_Update",
+      "kind": "github_repo",
+      "category": "television",
+      "status": "repository_verified_public",
+      "default_branch": "main",
+      "latest_commit_observed": "2026-10-10T19:29:36Z",
+      "note": "Repo công khai. Đã xác minh có playlist vn.m3u với 151 mục EXTINF. Lịch sử commit truy xuất được gần nhất kết thúc ngày 2026-10-10; giữ repo làm nguồn tham chiếu, không coi snapshot playlist hiện tại là đã kiểm thử phát."
+    },
+    {
+      "name": "thcoban IPTV Auto Update vn.m3u",
+      "url": "https://raw.githubusercontent.com/thcoban/IPTV_Auto_Update/main/vn.m3u",
+      "kind": "m3u",
+      "category": "television",
+      "status": "stale_snapshot_reference",
+      "observed_entries": 151,
+      "last_commit_observed": "2026-10-10T19:29:36Z",
+      "note": "Có 151 kênh thuộc các nhóm VTV, VTV Cab, HTV, Vĩnh Long, địa phương, trong nước và SCTV. Bản đã đọc có ít nhất các URL TV360 chứa JWT exp ngày 2026-10-11; tại thời điểm 2026-12-25 các token mẫu đó đã quá hạn. Lưu link, không nhập các URL token cũ vào playlist phân phối."
+    },
+    {
+      "name": "Football M3U Source Manager code reference",
+      "url": "https://github.com/dung122m/netflix1.1/blob/master/src/services/live/football/m3uSourceManager.ts",
+      "kind": "source_code",
+      "category": "sports",
+      "status": "reference_only",
+      "note": "Mã nguồn hiển thị hai default sources: THTT Live Sports tại https://thtt.pages.dev/tttt.m3u và TV360/COLA TV/Phòng BLV Bóng Đá trỏ tới raw vmttv. Có hỗ trợ LIVE_FOOTBALL_M3U_URLS qua biến môi trường để thêm URL tùy chọn. Không sao chép mã vào repo đích."
+    },
+    {
+      "name": "Xôi Lạc Z API source code reference",
+      "url": "https://github.com/longhyn89/xoilacz/blob/main/api/index.js",
+      "kind": "source_code",
+      "category": "sports",
+      "status": "reference_only",
+      "note": "File api/index.js đặt ORIGIN_URL_STATIC = https://tinyurl.com/ttthethao6; khai báo xoilacz.ca, xoilacz.io, xoilacz.live làm ROOT_DOMAINS; có logic tổng hợp M3U và proxy giải mã đường dẫn stream. Đây là mã nguồn tham chiếu, không phải URL playlist tĩnh."
+    }
+  ]
+}
