@@ -80,9 +80,9 @@ Lưu danh mục/ghi chú URL tại `08-Catalog/`; không xem các URL này là �
 ## Kiểm kê
 - 4 playlist M3U/M3U8.
 - 1 JSON ở gốc và 1 JSON plugin phim.
-- 13 file JavaScript.
-- 6 icon ICO.
+- 14 file JavaScript.
+- 7 icon ICO.
 - 1 README gốc.
-- Tổng cộng: 26 file nguồn/tài liệu trong gói gốc; không tính README hướng dẫn thư mục được tạo trên GitHub.
+- Tổng cộng: 28 file nguồn/tài liệu trong gói gốc; không tính README hướng dẫn thư mục được tạo trên GitHub.
 
 **Lưu ý bảo mật:** trước khi repo công khai, cần rà soát playlist và JSON/JS xem có token, khóa truy cập hoặc thông tin xác thực còn hiệu lực. Không tự ý xóa nội dung; nếu phát hiện dữ liệu nhạy cảm, tách riêng và hỏi người dùng trước khi công khai.
