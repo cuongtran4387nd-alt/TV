@@ -1,0 +1,29 @@
+file_goc,thu_muc_dich,ghi_chu
+tivi.m3u8,02-Truyen-Hinh/tivi.m3u8,Playlist truyền hình
+tvip.m3u,02-Truyen-Hinh/tvip.m3u,Playlist truyền hình
+tx.m3u8,04-Chua-Phan-Loai/tx.m3u8,Playlist đặc thù giữ riêng
+tz.m3u8,04-Chua-Phan-Loai/tz.m3u8,Playlist đặc thù giữ riêng
+pl_film.json,06-Plugin-JSON/pl_film.json,JSON phim
+plugin_film/clbpx_plugin.js,05-Plugin-JS/clbpx_plugin.js,Plugin phim
+plugin_film/demoo.js,05-Plugin-JS/demoo.js,Plugin phim
+plugin_film/kkphim_vaapp.js,05-Plugin-JS/kkphim_vaapp.js,Plugin phim
+plugin_film/nguonc_plugin.js,05-Plugin-JS/nguonc_plugin.js,Plugin phim
+plugin_film/phimhdcss.js,05-Plugin-JS/phimhdcss.js,Plugin phim
+plugin_film/tvhay.js,05-Plugin-JS/tvhay.js,Plugin phim/VOD
+plugin_film/clbphimxua-logo.ico,09-Logo-Icons/clbphimxua-logo.ico,Logo
+plugin_film/favicon.ico,09-Logo-Icons/favicon.ico,Icon
+plugin_film/icon-phimmoichill.ico,09-Logo-Icons/icon-phimmoichill.ico,Icon
+plugin_film/nguonc.ico,09-Logo-Icons/nguonc.ico,Logo
+dmo/demo.js,05-Plugin-JS/demo.js,Plugin JS
+dmo/demo1.js,05-Plugin-JS/demo1.js,Plugin JS
+dmo/javdock.js,05-Plugin-JS/javdock.js,Plugin đặc thù
+dmo/javhdporn.js,05-Plugin-JS/javhdporn.js,Plugin đặc thù
+dmo/javhdz.js,05-Plugin-JS/javhdz.js,Plugin đặc thù
+dmo/missav.js,05-Plugin-JS/missav.js,Plugin đặc thù
+dmo/supjav.js,05-Plugin-JS/supjav.js,Plugin đặc thù
+dmo/vlxx.js,05-Plugin-JS/vlxx.js,Plugin đặc thù
+dmo/javhd.ico,09-Logo-Icons/javhd.ico,Icon
+dmo/missav.ico,09-Logo-Icons/missav.ico,Icon
+dmo/vlxx.ico,09-Logo-Icons/vlxx.ico,Icon
+demo_plugin.json,06-Plugin-JSON/demo_plugin.json,JSON plugin
+README.md,07-Originals/TV-main/README.md,README gốc
